@@ -8,6 +8,9 @@ Nutzer).
 - **invite_code**: Einladungscode für die Registrierung. Gilt für beliebig viele Konten, bis er geändert wird.
   Leer heißt: Registrierung gesperrt (Anmelden geht weiter).
 
+- **admin_password**: Passwort für die Admin-Seite `/admin` (Konten verwalten, Passwort-Resets freigeben).
+  Leer heißt: Admin-Seite gesperrt. Ein langes, eigenes Passwort wählen; es hat nichts mit den Nutzerkonten zu tun.
+
 Nach dem Ändern speichern und das Add-on neu starten.
 
 ## Daten
